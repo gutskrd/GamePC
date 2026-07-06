@@ -1,0 +1,5 @@
+# installers / large files
+*.exe
+*.msi
+*.zip
+*.iso
